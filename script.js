@@ -1924,8 +1924,12 @@ function initPortfolioFilters() {
         buttons.forEach((btn) => {
             btn.addEventListener('click', () => {
                 // Toggle active state
-                buttons.forEach((b) => b.classList.remove('active'));
+                buttons.forEach((b) => {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-pressed', 'false');
+                });
                 btn.classList.add('active');
+                btn.setAttribute('aria-pressed', 'true');
 
                 const filterVal = btn.getAttribute('data-filter');
 

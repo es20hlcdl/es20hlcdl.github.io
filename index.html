@@ -36,7 +36,9 @@
     content="Portafolio profesional de Gustavo Abel Cáceres Martínez, especializado en geodesia, catastro, SIG, GNSS, cartografía y planificación territorial.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gustavocaceresmartinez.com/">
-  <meta property="og:image" content="https://gustavocaceresmartinez.com/assets/portada.png">
+  <meta property="og:image" content="https://gustavocaceresmartinez.com/assets/og-portada.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="es_BO">
 
   <!-- Twitter Card -->
@@ -44,7 +46,7 @@
   <meta name="twitter:title" content="Gustavo Abel Cáceres Martínez | Ingeniero Agrimensor, SIG, Catastro y Geodesia">
   <meta name="twitter:description"
     content="Portafolio profesional sobre geodesia, catastro, SIG, GNSS, cartografía y planificación territorial en Bolivia.">
-  <meta name="twitter:image" content="https://gustavocaceresmartinez.com/assets/portada.png">
+  <meta name="twitter:image" content="https://gustavocaceresmartinez.com/assets/og-portada.jpg">
 
   <!-- Datos estructurados -->
   <script type="application/ld+json">
@@ -360,7 +362,7 @@
         <div class="hero-panel-image">
           <div class="hero-globe-wrap" aria-hidden="true">
             <canvas id="hero-globe"></canvas>
-            <img class="hero-globe-logo" src="assets/logo.svg" alt="Logo institucional" decoding="async">
+            <img class="hero-globe-logo" src="assets/logo.svg" alt="" decoding="async">
             <div class="hero-globe-caption">Santa Cruz - Bolivia</div>
           </div>
         </div>
@@ -449,15 +451,15 @@
 
       <!-- Botonera de Filtros para Geoportafolio -->
       <div class="portfolio-filters reveal" id="geo-filters">
-        <button class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos</button>
-        <button class="filter-btn" data-filter="webmaps" data-i18n="filter-webmaps">Mapas Interactivos</button>
-        <button class="filter-btn" data-filter="storymaps" data-i18n="filter-storymaps">StoryMaps</button>
-        <button class="filter-btn" data-filter="map3d" data-i18n="filter-map3d">Mapas 3D</button>
+        <button type="button" class="filter-btn active" aria-pressed="true" data-filter="all" data-i18n="filter-all">Todos</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="webmaps" data-i18n="filter-webmaps">Mapas Interactivos</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="storymaps" data-i18n="filter-storymaps">StoryMaps</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="map3d" data-i18n="filter-map3d">Mapas 3D</button>
       </div>
 
       <div class="gallery-layout">
         <figure class="gallery-card gallery-card-feature reveal" data-category="webmaps">
-          <img src="assets/geoportal-optimized.jpg" alt="Geoportal Santa Cruz con cartografia interactiva"
+          <img src="assets/geoportal.webp" width="1000" height="580" alt="Geoportal Santa Cruz con cartografia interactiva"
             loading="lazy" decoding="async">
           <figcaption>
             <strong data-i18n="geo-sc-portal-title">Geoportal Santa Cruz</strong>
@@ -467,7 +469,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="webmaps">
-          <img src="assets/pantalla-principal-sistema.png" alt="Pantalla principal del sistema catastral" loading="lazy" decoding="async">
+          <img src="assets/sistema-catastral.webp" width="1600" height="770" alt="Pantalla principal del sistema catastral" loading="lazy" decoding="async">
           <figcaption>
             <strong data-i18n="geo-catastro-title">Sistema Catastral Municipal</strong>
             <span data-i18n="geo-catastro-desc">Sistema interactivo para la gestión y actualización catastral multifinalitaria.</span>
@@ -537,7 +539,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="webmaps">
-          <img src="assets/Rutas y mapas digitales Dark.jpg" alt="Mapa digital interactivo de Santa Cruz" loading="lazy"
+          <img src="assets/mapas-digitales.webp" width="1024" height="666" alt="Mapa digital interactivo de Santa Cruz" loading="lazy"
             decoding="async">
           <figcaption>
             <strong data-i18n="geo-digital-title">Mapas Digitales</strong>
@@ -561,10 +563,10 @@
 
       <!-- Botonera de Filtros para Galería -->
       <div class="portfolio-filters reveal" id="gallery-filters">
-        <button class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos</button>
-        <button class="filter-btn" data-filter="campo" data-i18n="filter-field">Campo</button>
-        <button class="filter-btn" data-filter="aereo" data-i18n="filter-aerial">Drones / Aérea</button>
-        <button class="filter-btn" data-filter="tecnico" data-i18n="filter-technical">Gabinete / Técnico</button>
+        <button type="button" class="filter-btn active" aria-pressed="true" data-filter="all" data-i18n="filter-all">Todos</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="campo" data-i18n="filter-field">Campo</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="aereo" data-i18n="filter-aerial">Drones / Aérea</button>
+        <button type="button" class="filter-btn" aria-pressed="false" data-filter="tecnico" data-i18n="filter-technical">Gabinete / Técnico</button>
       </div>
 
       <div class="gallery-layout" id="lightbox-gallery">
@@ -578,7 +580,7 @@
             data-full-src="assets/yo-geodesia-onu-1600.webp"
               alt="Participación profesional en espacio de geodesia e institucionalidad técnica"
               loading="lazy" decoding="async">
-            <img src="assets/FOTO DE GEODESIA ONU 4.jpg"
+            <img src="assets/taller-geodesia-onu.webp" width="1381" height="1019"
               alt="Sesión de trabajo técnico en taller regional de geodesia en la CEPAL / ONU"
               loading="lazy" decoding="async">
           </div>
@@ -593,11 +595,11 @@
         </figure>
         <figure class="gallery-card gallery-card-carousel reveal" data-category="tecnico">
           <div class="gallery-carousel-slides">
-            <img class="is-active" src="assets/imagen_simposio.jpeg"
+            <img class="is-active" src="assets/simposio-sirgas-1.webp" width="1204" height="1600"
               alt="Exposición en el Simposio SIRGAS 2026 en Montevideo, Uruguay"
               style="object-position: center 52%;"
               loading="lazy" decoding="async">
-            <img src="assets/imagen_simposio_2.jpeg"
+            <img src="assets/simposio-sirgas-2.webp" width="1200" height="1600"
               alt="Participación junto a colegas e investigadores en el Simposio SIRGAS 2026"
               style="object-position: center 30%;"
               loading="lazy" decoding="async">
@@ -612,7 +614,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="aereo">
-          <img src="assets/iglesia-san-miguel-dron.jpg"
+          <img src="assets/iglesia-san-miguel-dron.webp" width="1280" height="853"
             alt="Vista aérea de trabajo territorial en San Miguel de Velasco" loading="lazy"
             decoding="async">
           <figcaption>
@@ -622,7 +624,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="campo">
-          <img src="assets/comunidades.jpg" alt="Trabajo territorial con comunidades" loading="lazy"
+          <img src="assets/comunidades.webp" width="1215" height="911" alt="Trabajo territorial con comunidades" loading="lazy"
             decoding="async">
           <figcaption>
             <strong data-i18n="gal-img3-title">Diagnóstico y gestión comunitaria</strong>
@@ -646,13 +648,13 @@
         </figure>
         <figure class="gallery-card gallery-card-carousel reveal" data-category="tecnico">
           <div class="gallery-carousel-slides">
-            <img class="is-active" src="assets/igm-portada-gravimetro.jpg"
+            <img class="is-active" src="assets/gravimetria-1.webp" width="1000" height="750"
               alt="Trabajo técnico con gravímetro para marco vertical de referencia nacional" loading="lazy"
               decoding="async">
-            <img src="assets/GRAVIMETRO.jpg"
+            <img src="assets/gravimetria-2.webp" width="960" height="540"
               alt="Medición gravimétrica en campo con equipos para el marco vertical nacional (MARGEV)" loading="lazy"
               decoding="async">
-            <img src="assets/IMAGEN IGMA GAVIMETRO PROTADA.jpg"
+            <img src="assets/gravimetria-3.webp" width="1000" height="750"
               alt="Equipo técnico del IGM con gravímetros para el proyecto MARGEV" loading="lazy"
               decoding="async">
           </div>
@@ -668,7 +670,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="campo">
-          <img src="assets/levantamiento-datos-com.jpg" alt="Levantamiento de datos con equipo GNSS en campo"
+          <img src="assets/levantamiento-datos-com.webp" width="683" height="911" alt="Levantamiento de datos con equipo GNSS en campo"
             loading="lazy" decoding="async">
           <figcaption>
             <strong data-i18n="gal-img6-title">Topografía y cálculo de volúmenes</strong>
@@ -677,7 +679,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="campo">
-          <img src="assets/levantamiento-datos2.jpg" alt="Levantamiento técnico en obra con equipo GNSS"
+          <img src="assets/levantamiento-datos2.webp" width="684" height="911" alt="Levantamiento técnico en obra con equipo GNSS"
             loading="lazy" decoding="async">
           <figcaption>
             <strong data-i18n="gal-img7-title">Levantamiento catastral con GNSS</strong>
@@ -686,7 +688,7 @@
           </figcaption>
         </figure>
         <figure class="gallery-card reveal" data-category="campo">
-          <img src="assets/levantamiento-datos3.jpg" alt="Levantamiento y control topográfico en obra"
+          <img src="assets/levantamiento-datos3.webp" width="683" height="911" alt="Levantamiento y control topográfico en obra"
             loading="lazy" decoding="async">
           <figcaption>
             <strong data-i18n="gal-img8-title">Replanteo y control topográfico</strong>
